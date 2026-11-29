@@ -1,0 +1,13 @@
+[
+  {"name": "Merced, CA", "lat": 37.30, "lon": -120.48},
+  {"name": "San Francisco, CA", "lat": 37.77, "lon": -122.42},
+  {"name": "Los Angeles, CA", "lat": 34.05, "lon": -118.24},
+  {"name": "San Diego, CA", "lat": 32.72, "lon": -117.16},
+  {"name": "Sacramento, CA", "lat": 38.58, "lon": -121.49},
+  {"name": "Lake Tahoe, CA", "lat": 39.10, "lon": -120.03},
+  {"name": "Seattle, WA", "lat": 47.61, "lon": -122.33},
+  {"name": "Denver, CO", "lat": 39.74, "lon": -104.99},
+  {"name": "Chicago, IL", "lat": 41.88, "lon": -87.63},
+  {"name": "New York, NY", "lat": 40.71, "lon": -74.01},
+  {"name": "Miami, FL", "lat": 25.76, "lon": -80.19}
+]
